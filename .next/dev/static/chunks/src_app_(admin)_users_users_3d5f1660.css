@@ -1,0 +1,310 @@
+/* [project]/src/app/(admin)/users/users.css [app-client] (css) */
+.users-page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 24px;
+  font-family: Segoe UI, system-ui, sans-serif;
+}
+
+.page-header {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+  display: flex;
+}
+
+.page-title {
+  color: #1f2937;
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.header-actions {
+  gap: 12px;
+  display: flex;
+}
+
+.add-btn {
+  color: #fff;
+  cursor: pointer;
+  background-color: #27ae60;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 24px;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all .2s;
+  box-shadow: 0 4px 10px #27ae60;
+}
+
+.add-btn:hover {
+  background-color: #27ae60;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px #27ae60;
+}
+
+.reset-btn {
+  color: #fff;
+  cursor: pointer;
+  background-color: #6b7280;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all .2s;
+}
+
+.reset-btn:hover {
+  background-color: #4b5563;
+}
+
+.table-wrapper {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 15px -3px #0000001a, 0 4px 6px -4px #0000001a;
+}
+
+.users-table {
+  border-collapse: collapse;
+  color: #374151;
+  width: 100%;
+  font-size: 14.5px;
+}
+
+.users-table thead {
+  background: #f8fafc;
+}
+
+.users-table th {
+  text-align: left;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+  padding: 18px 20px;
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+.users-table th.text-center {
+  text-align: center;
+}
+
+.users-table td {
+  border-top: 1px solid #f1f5f9;
+  padding: 18px 20px;
+}
+
+.users-table tbody tr {
+  transition: background-color .2s;
+}
+
+.users-table tbody tr:hover {
+  background-color: #f8fafc;
+}
+
+.users-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.password-cell {
+  color: #64748b;
+  background: #f1f5f9;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-family: ui-monospace, monospace;
+  font-size: 13px;
+  display: inline-block;
+}
+
+.status-badge {
+  text-align: center;
+  border-radius: 9999px;
+  min-width: 92px;
+  padding: 6px 16px;
+  font-size: 12.5px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.status-active {
+  color: #166534;
+  background: #dcfce7;
+}
+
+.status-locked {
+  color: #b91c1c;
+  background: #fee2e2;
+}
+
+.action-btn {
+  font-weight: 600;
+  text-decoration: none;
+  transition: all .2s;
+}
+
+.action-btn.lock {
+  color: #dc2626;
+}
+
+.action-btn.lock:hover {
+  color: #b91c1c;
+  text-decoration: underline;
+}
+
+.action-btn.unlock {
+  color: #10b981;
+}
+
+.action-btn.unlock:hover {
+  color: #059669;
+  text-decoration: underline;
+}
+
+.empty-state {
+  text-align: center;
+  color: #64748b;
+  padding: 80px 20px;
+  font-size: 15px;
+}
+
+.pagination {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  margin-top: 32px;
+  display: flex;
+}
+
+.pagination-info {
+  color: #64748b;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.pagination-controls {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  display: flex;
+}
+
+.pagination-controls button {
+  color: #475569;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  min-width: 38px;
+  height: 38px;
+  font-weight: 500;
+  transition: all .2s;
+}
+
+.pagination-controls button:hover:not(:disabled) {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+}
+
+.pagination-controls button:disabled {
+  opacity: .4;
+  cursor: not-allowed;
+}
+
+.pagination-controls button.active {
+  color: #fff;
+  background: #2563eb;
+  border-color: #2563eb;
+  box-shadow: 0 2px 6px #2563eb4d;
+}
+
+.pagination-size {
+  color: #64748b;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  display: flex;
+}
+
+.pagination-size select {
+  cursor: pointer;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 14px;
+  transition: border-color .2s;
+}
+
+.pagination-size select:focus {
+  border-color: #3b82f6;
+  outline: none;
+}
+
+@media (max-width: 768px) {
+  .users-page {
+    padding: 16px;
+  }
+
+  .page-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .pagination {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+
+  .pagination-controls {
+    justify-content: center;
+  }
+
+  .users-table th, .users-table td {
+    padding: 14px 12px;
+    font-size: 13.5px;
+  }
+}
+
+.butonadd {
+  color: #fff;
+  cursor: pointer;
+  background-color: #27ae60;
+  border: none;
+  border-radius: 12px;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-left: 20px;
+  padding: 12px 24px;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all .2s;
+  display: inline-flex;
+  box-shadow: 0 4px 10px #27ae6066;
+}
+
+.butonadd:hover {
+  background-color: #219653;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px #27ae6080;
+}
+
+.butonadd:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 6px #27ae6066;
+}
+
+.butonadd:focus {
+  ring: 2px solid #27ae60;
+  ring-offset: 2px;
+  outline: none;
+}
+
+/*# sourceMappingURL=src_app_%28admin%29_users_users_3d5f1660.css.map*/

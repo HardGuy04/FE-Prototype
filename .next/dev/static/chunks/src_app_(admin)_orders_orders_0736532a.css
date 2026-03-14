@@ -1,0 +1,264 @@
+/* [project]/src/app/(admin)/orders/orders.css [app-client] (css) */
+body {
+  background: #f5f7fb;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+  color: #1f2937;
+  letter-spacing: .5px;
+  font-size: 30px;
+}
+
+button {
+  cursor: pointer;
+  transition: all .25s;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px #00000014;
+}
+
+.bg-blue-600 {
+  color: #fff;
+  background: linear-gradient(90deg, #2563eb, #4f46e5) !important;
+}
+
+.bg-white {
+  border: 1px solid #eef1f6;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px #0000000f;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+thead {
+  background: #f1f5f9;
+}
+
+thead th {
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+th, td {
+  text-align: left;
+  padding: 18px 20px;
+}
+
+tbody tr {
+  border-top: 1px solid #eef2f6;
+  transition: all .2s;
+}
+
+tbody tr:nth-child(2n) {
+  background: #fafbfc;
+}
+
+tbody tr:hover {
+  background: #f1f5f9;
+}
+
+.font-mono {
+  color: #1e293b;
+  font-weight: 700;
+}
+
+.font-medium {
+  color: #0f172a;
+  font-weight: 700;
+}
+
+.status-badge {
+  border-radius: 999px;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-flex;
+}
+
+.bg-yellow-100 {
+  background: #fef9c3 !important;
+}
+
+.text-yellow-700 {
+  font-weight: 600;
+  color: #92400e !important;
+}
+
+.bg-green-100 {
+  background: #dcfce7 !important;
+}
+
+.text-green-700 {
+  font-weight: 600;
+  color: #166534 !important;
+}
+
+.bg-red-100 {
+  background: #fee2e2 !important;
+}
+
+.text-red-700 {
+  font-weight: 600;
+  color: #991b1b !important;
+}
+
+.bg-green-600 {
+  background: linear-gradient(90deg, #22c55e, #16a34a) !important;
+}
+
+.bg-green-600:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px #22c55e66;
+  background: linear-gradient(90deg, #16a34a, #15803d) !important;
+}
+
+.bg-red-600 {
+  background: linear-gradient(90deg, #ef4444, #dc2626) !important;
+}
+
+.bg-red-600:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px #ef444466;
+  background: linear-gradient(90deg, #dc2626, #b91c1c) !important;
+}
+
+.text-white {
+  letter-spacing: .3px;
+  font-weight: 600;
+}
+
+.rounded-xl {
+  border-radius: 10px;
+}
+
+.rounded-full {
+  border-radius: 999px;
+}
+
+td {
+  color: #374151;
+  font-size: 14px;
+}
+
+th, td {
+  padding: 16px;
+}
+
+th svg {
+  vertical-align: middle;
+  margin-right: 6px;
+}
+
+.status-badge svg {
+  width: 14px;
+  height: 14px;
+}
+
+@media (max-width: 900px) {
+  table {
+    font-size: 13px;
+  }
+
+  th, td {
+    padding: 12px;
+  }
+}
+
+@media (max-width: 700px) {
+  .flex {
+    flex-wrap: wrap;
+  }
+
+  button {
+    padding: 6px 14px;
+    font-size: 13px;
+  }
+}
+
+.pagination-wrapper {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+  display: flex;
+}
+
+.pagination-info strong {
+  color: #1e293b;
+}
+
+.pagination {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+  display: flex;
+}
+
+.pagination-info {
+  color: #555;
+  font-size: 14px;
+}
+
+.pagination-controls {
+  gap: 6px;
+  display: flex;
+}
+
+.pagination-controls button {
+  cursor: pointer;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 14px;
+}
+
+.pagination-controls button:hover:not(:disabled) {
+  background: #f0f0f0;
+}
+
+.pagination-controls button.active {
+  color: #fff;
+  background: #2563eb;
+  border-color: #2563eb;
+}
+
+.pagination-controls button:disabled {
+  opacity: .4;
+  cursor: not-allowed;
+}
+
+.pagination-size {
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  display: flex;
+}
+
+.pagination-size select {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 6px 10px;
+}
+
+.px-4 py-1 rounded-full text-xs bg-blue-100 text-blue-700 {
+  color: #10d4f2;
+}
+
+/*# sourceMappingURL=src_app_%28admin%29_orders_orders_0736532a.css.map*/

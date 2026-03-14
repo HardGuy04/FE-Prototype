@@ -1,0 +1,198 @@
+/* [project]/src/app/(admin)/warehouse/warehouse.css [app-client] (css) */
+body {
+  background: #f5f7fb;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+  color: #1f2937;
+  letter-spacing: .4px;
+}
+
+.grid {
+  grid-template-columns: 1fr;
+  gap: 20px;
+  display: grid;
+}
+
+.bg-white {
+  background: #fff;
+  border: 1px solid #eef1f6;
+  border-radius: 22px;
+  transition: all .25s;
+  box-shadow: 0 10px 30px #0000000f;
+}
+
+.bg-white:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 36px #0000001a;
+}
+
+.flex {
+  display: flex;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.gap-4 {
+  gap: 16px;
+}
+
+.font-mono {
+  color: #1e293b;
+  font-family: monospace;
+  font-weight: 700;
+}
+
+.text-xl {
+  font-size: 20px;
+}
+
+.text-gray-600 {
+  color: #64748b;
+}
+
+input {
+  border: 1px solid #d1d5db;
+  border-radius: 14px;
+  padding: 12px 16px;
+  font-size: 14px;
+  transition: all .2s;
+}
+
+input:focus {
+  border-color: #2563eb;
+  outline: none;
+  box-shadow: 0 0 0 3px #2563eb26;
+}
+
+button {
+  cursor: pointer;
+  letter-spacing: .3px;
+  border: none;
+  font-weight: 600;
+  transition: all .2s;
+}
+
+.bg-emerald-600 {
+  color: #fff;
+  background: linear-gradient(90deg, #10b981, #059669);
+}
+
+.bg-emerald-600:hover {
+  background: linear-gradient(90deg, #059669, #047857);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px #10b98166;
+}
+
+.disabled\:bg-gray-300:disabled {
+  color: #6b7280;
+  cursor: not-allowed;
+  box-shadow: none;
+  background: #d1d5db;
+  transform: none;
+}
+
+.rounded-3xl {
+  border-radius: 24px;
+}
+
+.rounded-2xl {
+  border-radius: 14px;
+}
+
+.p-8 {
+  padding: 32px;
+}
+
+.px-5 {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.py-3 {
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.px-8 {
+  padding-left: 32px;
+  padding-right: 32px;
+}
+
+@media (max-width: 900px) {
+  .bg-white {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  input {
+    width: 100%;
+  }
+}
+
+.pagination {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+  display: flex;
+}
+
+.pagination-info {
+  color: #555;
+  font-size: 14px;
+}
+
+.pagination-controls {
+  gap: 6px;
+  display: flex;
+}
+
+.pagination-controls button {
+  cursor: pointer;
+  color: #fff;
+  background: #2563eb;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 14px;
+}
+
+.pagination-controls button:hover:not(:disabled) {
+  background: #f0f0f0;
+}
+
+.pagination-controls button.active {
+  color: #000;
+  background: #fff;
+  border-color: #2563eb;
+}
+
+.pagination-controls button:disabled {
+  opacity: .4;
+  cursor: not-allowed;
+}
+
+.pagination-size {
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  display: flex;
+}
+
+.pagination-size select {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 6px 10px;
+}
+
+/*# sourceMappingURL=src_app_%28admin%29_warehouse_warehouse_78c113b6.css.map*/

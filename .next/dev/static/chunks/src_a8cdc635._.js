@@ -1,0 +1,1323 @@
+(globalThis.TURBOPACK || (globalThis.TURBOPACK = [])).push([typeof document === "object" ? document.currentScript : undefined,
+"[project]/src/lib/dummyData.ts [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "dummyOrders",
+    ()=>dummyOrders,
+    "dummyProducts",
+    ()=>dummyProducts,
+    "dummyRevenue",
+    ()=>dummyRevenue,
+    "dummyTopProducts",
+    ()=>dummyTopProducts,
+    "dummyUsers",
+    ()=>dummyUsers
+]);
+const dummyProducts = [
+    {
+        id: "ae203622-743c-4308-824a-d158054b05da",
+        name: "Optimum Nutrition Gold Standard 100% Whey 2.27kg",
+        price: 1590000,
+        stock: 50,
+        category: "Thực phẩm",
+        tags: [
+            "best-seller",
+            "whey",
+            "chocolate"
+        ],
+        image: "https://placehold.co/600x600?text=ON+Gold+Standard",
+        description: "Whey protein bán chạy nhất thế giới. 24g protein/serving, 5.5g BCAA. Hương Double Rich Chocolate."
+    },
+    {
+        id: "bcf3d614-17b0-4818-a363-6258d404c535",
+        name: "MuscleTech NitroTech 100% Whey Gold 2.27kg",
+        price: 1490000,
+        stock: 35,
+        category: "Thực phẩm",
+        tags: [
+            "whey",
+            "isolate",
+            "low-fat"
+        ],
+        image: "https://placehold.co/600x600?text=NitroTech",
+        description: "Whey protein isolate cao cấp, 24g protein, ít béo ít đường. Hương Cookies & Cream."
+    },
+    {
+        id: "bfcf9a49-514b-49bf-a6c0-3eaab44cc286",
+        name: "Rule 1 R1 Protein 2.27kg",
+        price: 1650000,
+        stock: 20,
+        category: "Thực phẩm",
+        tags: [
+            "whey",
+            "isolate",
+            "zero-sugar"
+        ],
+        image: "https://placehold.co/600x600?text=Rule+1",
+        description: "Whey isolate/hydrolysate siêu tinh khiết, 25g protein, 0g đường. Hương Vanilla."
+    },
+    {
+        id: "4be3e569-7602-49b3-9668-da286e4c59b5",
+        name: "Cellucor C4 Original Pre-Workout 60 servings",
+        price: 890000,
+        stock: 40,
+        category: "Phụ kiện",
+        tags: [
+            "energy",
+            "pre-workout",
+            "caffeine"
+        ],
+        image: "https://placehold.co/600x600?text=C4+Original",
+        description: "Pre-workout năng lượng cao với Caffeine 150mg, Beta-Alanine, Creatine Nitrate. Hương Cherry Limeade."
+    },
+    {
+        id: "e2ea61bc-a653-4417-a037-969f6c6976a2",
+        name: "Ghost Legend V2 Pre-Workout 25 servings",
+        price: 1050000,
+        stock: 25,
+        category: "Phụ kiện",
+        tags: [
+            "premium",
+            "pre-workout",
+            "high-caffeine"
+        ],
+        image: "https://placehold.co/600x600?text=Ghost+Legend",
+        description: "Pre-workout cao cấp với L-Citrulline 4g, Caffeine 250mg. Hương Sour Watermelon."
+    },
+    {
+        id: "511ea13f-ef74-42ee-9024-e5dbf97e9813",
+        name: "Xtend Original BCAA 90 servings",
+        price: 750000,
+        stock: 60,
+        category: "Thực phẩm",
+        tags: [
+            "bcaa",
+            "recovery",
+            "electrolytes"
+        ],
+        image: "https://placehold.co/600x600?text=Xtend+BCAA",
+        description: "7g BCAA (tỷ lệ 2:1:1), Glutamine, Citrulline Malate, điện giải. Hương Mango Madness."
+    },
+    {
+        id: "f94001e5-711f-470d-b022-4499d2a0e6d1",
+        name: "Applied Nutrition ABE EAA 375g",
+        price: 620000,
+        stock: 30,
+        category: "Thực phẩm",
+        tags: [
+            "eaa",
+            "amino",
+            "recovery"
+        ],
+        image: "https://placehold.co/600x600?text=ABE+EAA",
+        description: "9 axit amin thiết yếu, hỗ trợ tổng hợp protein cơ bắp. Hương Candy Ice Blast."
+    },
+    {
+        id: "40061e02-ddb0-4f02-bcfb-368f0e34706b",
+        name: "Optimum Nutrition Micronized Creatine 600g",
+        price: 550000,
+        stock: 80,
+        category: "Thực phẩm",
+        tags: [
+            "creatine",
+            "strength",
+            "unflavored"
+        ],
+        image: "https://placehold.co/600x600?text=ON+Creatine",
+        description: "Creatine monohydrate siêu mịn, tăng sức mạnh & kích thước cơ. Unflavored, 120 servings."
+    },
+    {
+        id: "96088c11-224c-413d-8d9d-ce7d3d71f995",
+        name: "MuscleTech Platinum Creatine 400g",
+        price: 350000,
+        stock: 100,
+        category: "Thực phẩm",
+        tags: [
+            "creatine",
+            "value",
+            "unflavored"
+        ],
+        image: "https://placehold.co/600x600?text=MT+Creatine",
+        description: "Creatine monohydrate HPLC-tested, 5g/serving, 80 servings. Không mùi vị."
+    },
+    {
+        id: "ea217b51-a77b-41cb-8970-8301e49f0129",
+        name: "Omega-3 Fish Oil 1000mg 200 viên",
+        price: 320000,
+        stock: 150,
+        category: "Thực phẩm",
+        tags: [
+            "omega-3",
+            "heart",
+            "joint"
+        ],
+        image: "https://placehold.co/600x600?text=Omega+3",
+        description: "EPA 360mg + DHA 240mg/viên. Hỗ trợ tim mạch, khớp và não bộ."
+    },
+    {
+        id: "2d9849c3-42f4-474c-b874-8b5feeaf9324",
+        name: "Multivitamin Daily 60 viên",
+        price: 280000,
+        stock: 200,
+        category: "Thực phẩm",
+        tags: [
+            "multivitamin",
+            "daily",
+            "health"
+        ],
+        image: "https://placehold.co/600x600?text=Multivitamin",
+        description: "Vitamin tổng hợp A, B, C, D, E, K, kẽm, sắt, magie. Dùng 1 viên/ngày."
+    },
+    {
+        id: "a0a7dbec-81b5-499a-a823-9207931f9d60",
+        name: "Protein Bar hộp 12 thanh – Chocolate Brownie",
+        price: 580000,
+        stock: 70,
+        category: "Thực phẩm",
+        tags: [
+            "snack",
+            "protein-bar",
+            "low-sugar"
+        ],
+        image: "https://placehold.co/600x600?text=Protein+Bar",
+        description: "20g protein, 1g đường/thanh. Snack tiện lợi sau tập hoặc giữa bữa."
+    },
+    {
+        id: "3b6f395d-3d93-498e-a6a2-876a297cd495",
+        name: "Bao tay tập gym có đệm",
+        price: 250000,
+        stock: 120,
+        category: "Phụ kiện",
+        tags: [
+            "gloves",
+            "gym",
+            "wrist-support"
+        ],
+        image: "https://placehold.co/600x600?text=Gym+Gloves",
+        description: "Chất liệu da tổng hợp + neoprene, đệm lòng bàn tay, quấn cổ tay. Size S-XL."
+    },
+    {
+        id: "7a678ccf-3053-4b2c-9acc-9c6608fb9c2c",
+        name: "Bình lắc Shaker 700ml",
+        price: 120000,
+        stock: 200,
+        category: "Phụ kiện",
+        tags: [
+            "shaker",
+            "bottle",
+            "bpa-free"
+        ],
+        image: "https://placehold.co/600x600?text=Shaker",
+        description: "Bình shaker 2 ngăn, lưới lọc inox, chống rò rỉ. BPA-free."
+    },
+    {
+        id: "a803e355-91f5-41af-87f4-df7d3b6db4c8",
+        name: "Đai lưng mềm tập gym",
+        price: 380000,
+        stock: 45,
+        category: "Phụ kiện",
+        tags: [
+            "belt",
+            "support",
+            "squat"
+        ],
+        image: "https://placehold.co/600x600?text=Gym+Belt",
+        description: "Đai lưng neoprene 6 inch, hỗ trợ thắt lưng khi squat, deadlift. Size M-XXL."
+    },
+    {
+        id: "dadb00de-699c-49ce-bb20-783e0d2253c5",
+        name: "Hydroxycut Hardcore Elite 100 viên",
+        price: 680000,
+        stock: 55,
+        category: "Thực phẩm",
+        tags: [
+            "fat-burner",
+            "weight-loss",
+            "thermogenic"
+        ],
+        image: "https://placehold.co/600x600?text=Hydroxycut",
+        description: "Fat burner mạnh với Caffeine Anhydrous, Coleus Extract. Hỗ trợ giảm mỡ hiệu quả."
+    },
+    {
+        id: "36067f4f-fdb7-4c82-a040-c8b14ab1c731",
+        name: "L-Carnitine 3000 Liquid 480ml",
+        price: 420000,
+        stock: 65,
+        category: "Thực phẩm",
+        tags: [
+            "l-carnitine",
+            "liquid",
+            "fat-loss"
+        ],
+        image: "https://placehold.co/600x600?text=L-Carnitine",
+        description: "L-Carnitine dạng nước, hấp thu nhanh, 3000mg/serving. Hương Green Apple. 32 servings."
+    },
+    {
+        id: "b92c7f68-1250-42a9-81e2-d5f13c10a16a",
+        name: "Mass Gainer Serious Mass 5.4kg",
+        price: 1850000,
+        stock: 30,
+        category: "Thực phẩm",
+        tags: [
+            "mass-gainer",
+            "weight-gain",
+            "high-calorie"
+        ],
+        image: "https://placehold.co/600x600?text=Serious+Mass",
+        description: "1250 calories, 50g protein/serving. Dành cho người gầy muốn tăng cân nhanh. Hương Chocolate."
+    }
+];
+const dummyUsers = [
+    {
+        id: "42cb696e-8e78-4ec8-bfa3-acdb0c1508d4",
+        email: "admin@fitness.com",
+        password: "$2b$10$dcRf.UqwdPO1U2AQvW49EuGTlqSCTvUoMT.bbLzKCSaJJwEZDlcZm",
+        firstName: "System",
+        lastName: "Admin",
+        role: "admin",
+        isActive: true,
+        createdAt: "2026-03-12T13:35:06.742464",
+        updatedAt: "2026-03-12T13:35:06.742464"
+    },
+    {
+        id: "261212d5-20aa-4ebd-96a4-8ae0f1ba7779",
+        email: "nguyenvana@gmail.com",
+        password: "$2b$10$BgyGhwNEjBemW5MQMs7p4ug5VDoryR6goZX2lxFMy8/62IIbKWBZS",
+        firstName: "Văn A",
+        lastName: "Nguyễn",
+        role: "customer",
+        isActive: true,
+        createdAt: "2026-03-12T13:35:06.833477",
+        updatedAt: "2026-03-12T13:35:06.833477"
+    },
+    {
+        id: "3ef4b88f-d2d7-4499-a1ad-9c16433fc459",
+        email: "tranthib@gmail.com",
+        password: "$2b$10$BgyGhwNEjBemW5MQMs7p4ug5VDoryR6goZX2lxFMy8/62IIbKWBZS",
+        firstName: "Thị B",
+        lastName: "Trần",
+        role: "customer",
+        isActive: true,
+        createdAt: "2026-03-12T13:35:06.833477",
+        updatedAt: "2026-03-12T13:35:06.833477"
+    },
+    {
+        id: "9c43cb30-52bb-459f-9ecd-a1f1b9c6b1cc",
+        email: "levanc@gmail.com",
+        password: "$2b$10$BgyGhwNEjBemW5MQMs7p4ug5VDoryR6goZX2lxFMy8/62IIbKWBZS",
+        firstName: "Văn C",
+        lastName: "Lê",
+        role: "customer",
+        isActive: true,
+        createdAt: "2026-03-12T13:35:06.833477",
+        updatedAt: "2026-03-12T13:35:06.833477"
+    },
+    {
+        id: "8bed8ec7-bc9c-49a1-b4be-8508e58834dc",
+        email: "warehouse@fitness.com",
+        password: "$2b$10$0HseAnEonFVjtnpRq6M.2.wiRCrb5XTi7SPypQrOlVpcaMJN0CqhW",
+        firstName: "Kho",
+        lastName: "Nhân viên",
+        role: "warehouse_worker",
+        isActive: true,
+        createdAt: "2026-03-12T13:35:06.888788",
+        updatedAt: "2026-03-12T13:35:06.888788"
+    }
+];
+const dummyOrders = [
+    {
+        id: "0ad39860-7190-4d62-a144-8a4d32dc7512",
+        userId: "261212d5-20aa-4ebd-96a4-8ae0f1ba7779",
+        status: "delivered",
+        totalAmount: 3090000.00,
+        shippingAddress: "123 Nguyễn Huệ, Quận 1, TP.HCM",
+        createdAt: "2026-03-12T13:35:06.902901",
+        updatedAt: "2026-03-12T13:35:06.902901"
+    },
+    {
+        id: "84571b9f-620b-40c5-9ca5-87b660d6ea2f",
+        userId: "3ef4b88f-d2d7-4499-a1ad-9c16433fc459",
+        status: "shipped",
+        totalAmount: 1100000.00,
+        shippingAddress: "456 Lê Lợi, Quận 3, TP.HCM",
+        createdAt: "2026-03-12T13:35:06.90848",
+        updatedAt: "2026-03-12T13:35:06.90848"
+    },
+    {
+        id: "c7455fdf-437b-4c46-8722-76f4162dacfe",
+        userId: "9c43cb30-52bb-459f-9ecd-a1f1b9c6b1cc",
+        status: "pending",
+        totalAmount: 1850000.00,
+        shippingAddress: "789 Trần Hưng Đạo, Quận 5, TP.HCM",
+        createdAt: "2026-03-12T13:35:06.911715",
+        updatedAt: "2026-03-12T13:35:06.911715"
+    },
+    {
+        id: "9be8af90-4a60-433f-b988-5015f5431f5a",
+        userId: "261212d5-20aa-4ebd-96a4-8ae0f1ba7779",
+        status: "confirmed",
+        totalAmount: 1240000.00,
+        shippingAddress: "123 Nguyễn Huệ, Quận 1, TP.HCM",
+        createdAt: "2026-03-12T13:35:06.914192",
+        updatedAt: "2026-03-12T13:35:06.914192"
+    }
+];
+const dummyRevenue = [
+    {
+        date: "03/01",
+        revenue: 12400000
+    },
+    {
+        date: "03/02",
+        revenue: 18500000
+    },
+    {
+        date: "03/03",
+        revenue: 9200000
+    },
+    {
+        date: "03/04",
+        revenue: 21500000
+    },
+    {
+        date: "03/05",
+        revenue: 16800000
+    }
+];
+const dummyTopProducts = [
+    {
+        name: "Tạ tay 20kg",
+        sales: 245
+    },
+    {
+        name: "Máy chạy bộ điện",
+        sales: 89
+    },
+    {
+        name: "Áo tập gym pro",
+        sales: 67
+    }
+];
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/src/components/admin/ProductForm.tsx [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "default",
+    ()=>ProductForm
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
+;
+var _s = __turbopack_context__.k.signature();
+'use client';
+;
+function ProductForm({ product, onClose, onSave }) {
+    _s();
+    const [form, setForm] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])({
+        name: product?.name || '',
+        price: product?.price || '',
+        stock: product?.stock || '',
+        category: product?.category || 'Tạ',
+        tags: product?.tags || []
+    });
+    const [images, setImages] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(product?.images || []);
+    const handleImageUpload = (e)=>{
+        const files = Array.from(e.target.files);
+        const urls = files.map((file)=>URL.createObjectURL(file));
+        setImages([
+            ...images,
+            ...urls
+        ]);
+    };
+    const handleSubmit = (e)=>{
+        e.preventDefault();
+        onSave({
+            ...form,
+            price: Number(form.price),
+            stock: Number(form.stock),
+            images
+        });
+    };
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        className: "fixed inset-0 bg-black/70 flex items-center justify-center z-50",
+        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+            className: "bg-white rounded-3xl w-full max-w-2xl max-h-[90vh] overflow-auto",
+            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "p-8",
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
+                        className: "text-2xl font-bold mb-6",
+                        children: product ? 'Sửa sản phẩm' : 'Thêm sản phẩm mới'
+                    }, void 0, false, {
+                        fileName: "[project]/src/components/admin/ProductForm.tsx",
+                        lineNumber: 35,
+                        columnNumber: 11
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("form", {
+                        onSubmit: handleSubmit,
+                        className: "space-y-6",
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                                        children: "Tên sản phẩm"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/components/admin/ProductForm.tsx",
+                                        lineNumber: 39,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                                        value: form.name,
+                                        onChange: (e)=>setForm({
+                                                ...form,
+                                                name: e.target.value
+                                            }),
+                                        className: "w-full border rounded-xl px-4 py-3 mt-1",
+                                        required: true
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/components/admin/ProductForm.tsx",
+                                        lineNumber: 40,
+                                        columnNumber: 15
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/src/components/admin/ProductForm.tsx",
+                                lineNumber: 38,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: "grid grid-cols-2 gap-6",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                                                children: "Giá (đ)"
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/admin/ProductForm.tsx",
+                                                lineNumber: 50,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                                                type: "number",
+                                                value: form.price,
+                                                onChange: (e)=>setForm({
+                                                        ...form,
+                                                        price: e.target.value
+                                                    }),
+                                                className: "w-full border rounded-xl px-4 py-3 mt-1",
+                                                required: true
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/admin/ProductForm.tsx",
+                                                lineNumber: 51,
+                                                columnNumber: 17
+                                            }, this)
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/src/components/admin/ProductForm.tsx",
+                                        lineNumber: 49,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                                                children: "Tồn kho"
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/admin/ProductForm.tsx",
+                                                lineNumber: 60,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                                                type: "number",
+                                                value: form.stock,
+                                                onChange: (e)=>setForm({
+                                                        ...form,
+                                                        stock: e.target.value
+                                                    }),
+                                                className: "w-full border rounded-xl px-4 py-3 mt-1",
+                                                required: true
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/admin/ProductForm.tsx",
+                                                lineNumber: 61,
+                                                columnNumber: 17
+                                            }, this)
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/src/components/admin/ProductForm.tsx",
+                                        lineNumber: 59,
+                                        columnNumber: 15
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/src/components/admin/ProductForm.tsx",
+                                lineNumber: 48,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                                        children: "Danh mục"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/components/admin/ProductForm.tsx",
+                                        lineNumber: 72,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("select", {
+                                        value: form.category,
+                                        onChange: (e)=>setForm({
+                                                ...form,
+                                                category: e.target.value
+                                            }),
+                                        className: "w-full border rounded-xl px-4 py-3 mt-1",
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                                                children: "Tạ"
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/admin/ProductForm.tsx",
+                                                lineNumber: 78,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                                                children: "Máy tập"
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/admin/ProductForm.tsx",
+                                                lineNumber: 79,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                                                children: "Quần áo"
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/admin/ProductForm.tsx",
+                                                lineNumber: 80,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                                                children: "Phụ kiện"
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/admin/ProductForm.tsx",
+                                                lineNumber: 81,
+                                                columnNumber: 17
+                                            }, this)
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/src/components/admin/ProductForm.tsx",
+                                        lineNumber: 73,
+                                        columnNumber: 15
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/src/components/admin/ProductForm.tsx",
+                                lineNumber: 71,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                                        children: "Upload nhiều ảnh (có thể chọn nhiều)"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/components/admin/ProductForm.tsx",
+                                        lineNumber: 86,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                                        type: "file",
+                                        multiple: true,
+                                        accept: "image/*",
+                                        onChange: handleImageUpload,
+                                        className: "mt-2"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/components/admin/ProductForm.tsx",
+                                        lineNumber: 87,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        className: "flex gap-3 mt-4 flex-wrap",
+                                        children: images.map((img, i)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                                                src: img,
+                                                className: "w-20 h-20 object-cover rounded-xl"
+                                            }, i, false, {
+                                                fileName: "[project]/src/components/admin/ProductForm.tsx",
+                                                lineNumber: 90,
+                                                columnNumber: 19
+                                            }, this))
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/components/admin/ProductForm.tsx",
+                                        lineNumber: 88,
+                                        columnNumber: 15
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/src/components/admin/ProductForm.tsx",
+                                lineNumber: 85,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: "flex gap-4 pt-6",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                        type: "button",
+                                        onClick: onClose,
+                                        className: "flex-1 py-4 border rounded-2xl font-medium",
+                                        children: "Hủy"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/components/admin/ProductForm.tsx",
+                                        lineNumber: 96,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                        type: "submit",
+                                        className: "flex-1 py-4 bg-blue-600 text-white rounded-2xl font-medium hover:bg-blue-700",
+                                        children: "Lưu sản phẩm"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/components/admin/ProductForm.tsx",
+                                        lineNumber: 103,
+                                        columnNumber: 15
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/src/components/admin/ProductForm.tsx",
+                                lineNumber: 95,
+                                columnNumber: 13
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/src/components/admin/ProductForm.tsx",
+                        lineNumber: 37,
+                        columnNumber: 11
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/src/components/admin/ProductForm.tsx",
+                lineNumber: 34,
+                columnNumber: 9
+            }, this)
+        }, void 0, false, {
+            fileName: "[project]/src/components/admin/ProductForm.tsx",
+            lineNumber: 33,
+            columnNumber: 7
+        }, this)
+    }, void 0, false, {
+        fileName: "[project]/src/components/admin/ProductForm.tsx",
+        lineNumber: 32,
+        columnNumber: 5
+    }, this);
+}
+_s(ProductForm, "D5b00mVd+E2guFEXdfVLQeSeEQo=");
+_c = ProductForm;
+var _c;
+__turbopack_context__.k.register(_c, "ProductForm");
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/src/app/(admin)/products/page.tsx [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "default",
+    ()=>ProductsPage
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$dummyData$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/lib/dummyData.ts [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$admin$2f$ProductForm$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/admin/ProductForm.tsx [app-client] (ecmascript)");
+;
+var _s = __turbopack_context__.k.signature();
+'use client';
+;
+;
+;
+;
+function ProductsPage() {
+    _s();
+    const [products, setProducts] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])([]);
+    const [showForm, setShowForm] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
+    const [editingProduct, setEditingProduct] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(null);
+    // Search inputs
+    const [nameInput, setNameInput] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])('');
+    const [priceInput, setPriceInput] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])('');
+    const [stockInput, setStockInput] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])('');
+    const [categoryInput, setCategoryInput] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])('');
+    const [search, setSearch] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])({
+        name: '',
+        price: '',
+        stock: '',
+        category: ''
+    });
+    // Pagination
+    const [currentPage, setCurrentPage] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(1);
+    const [pageSize, setPageSize] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(10);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
+        "ProductsPage.useEffect": ()=>{
+            const savedProducts = localStorage.getItem("products");
+            if (savedProducts) {
+                setProducts(JSON.parse(savedProducts));
+            } else {
+                setProducts(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$dummyData$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["dummyProducts"]);
+            }
+        }
+    }["ProductsPage.useEffect"], []);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
+        "ProductsPage.useEffect": ()=>{
+            if (products.length > 0) {
+                localStorage.setItem("products", JSON.stringify(products));
+            }
+        }
+    }["ProductsPage.useEffect"], [
+        products
+    ]);
+    const handleDelete = (id)=>{
+        if (!confirm("Bạn có chắc muốn xóa sản phẩm này?")) return;
+        const updated = products.filter((p)=>p.id !== id);
+        setProducts(updated);
+    };
+    const handleAddProduct = ()=>{
+        setEditingProduct(null);
+        setShowForm(true);
+    };
+    const handleEditProduct = (product)=>{
+        setEditingProduct(product);
+        setShowForm(true);
+    };
+    const handleSaveProduct = (newProduct)=>{
+        if (editingProduct) {
+            const updated = products.map((p)=>p.id === editingProduct.id ? {
+                    ...newProduct,
+                    id: editingProduct.id
+                } : p);
+            setProducts(updated);
+        } else {
+            const newData = [
+                ...products,
+                {
+                    ...newProduct,
+                    id: Date.now()
+                }
+            ];
+            setProducts(newData);
+        }
+        setShowForm(false);
+    };
+    const handleSearch = ()=>{
+        setSearch({
+            name: nameInput,
+            price: priceInput,
+            stock: stockInput,
+            category: categoryInput
+        });
+        setCurrentPage(1); // reset về trang 1 khi search
+    };
+    const filteredProducts = products.filter((product)=>{
+        const matchName = !search.name || product.name.toLowerCase().includes(search.name.toLowerCase());
+        const matchPrice = !search.price || product.price.toString().includes(search.price);
+        const matchStock = !search.stock || product.stock.toString().includes(search.stock);
+        const matchCategory = !search.category || product.category === search.category;
+        return matchName && matchPrice && matchStock && matchCategory;
+    });
+    // Pagination logic
+    const totalPages = Math.ceil(filteredProducts.length / pageSize);
+    const paginatedProducts = filteredProducts.slice((currentPage - 1) * pageSize, currentPage * pageSize);
+    const handlePageSizeChange = (e)=>{
+        setPageSize(Number(e.target.value));
+        setCurrentPage(1);
+    };
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        className: "products-page",
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "products-header",
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
+                        children: "Quản lý Sản phẩm"
+                    }, void 0, false, {
+                        fileName: "[project]/src/app/(admin)/products/page.tsx",
+                        lineNumber: 94,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                        className: "add-btn",
+                        onClick: handleAddProduct,
+                        children: "+ Thêm sản phẩm"
+                    }, void 0, false, {
+                        fileName: "[project]/src/app/(admin)/products/page.tsx",
+                        lineNumber: 95,
+                        columnNumber: 9
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/src/app/(admin)/products/page.tsx",
+                lineNumber: 93,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "search-bar",
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                        type: "text",
+                        placeholder: "Tên sản phẩm",
+                        value: nameInput,
+                        onChange: (e)=>setNameInput(e.target.value)
+                    }, void 0, false, {
+                        fileName: "[project]/src/app/(admin)/products/page.tsx",
+                        lineNumber: 102,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                        type: "number",
+                        placeholder: "Giá",
+                        value: priceInput,
+                        onChange: (e)=>setPriceInput(e.target.value)
+                    }, void 0, false, {
+                        fileName: "[project]/src/app/(admin)/products/page.tsx",
+                        lineNumber: 108,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                        type: "number",
+                        placeholder: "Tồn kho",
+                        value: stockInput,
+                        onChange: (e)=>setStockInput(e.target.value)
+                    }, void 0, false, {
+                        fileName: "[project]/src/app/(admin)/products/page.tsx",
+                        lineNumber: 114,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("select", {
+                        value: categoryInput,
+                        onChange: (e)=>setCategoryInput(e.target.value),
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                                value: "",
+                                children: "Tất cả danh mục"
+                            }, void 0, false, {
+                                fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                lineNumber: 121,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                                value: "Thực phẩm",
+                                children: "Thực phẩm"
+                            }, void 0, false, {
+                                fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                lineNumber: 122,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                                value: "Phụ kiện",
+                                children: "Phụ kiện"
+                            }, void 0, false, {
+                                fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                lineNumber: 123,
+                                columnNumber: 11
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/src/app/(admin)/products/page.tsx",
+                        lineNumber: 120,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                        className: "search-btn",
+                        onClick: handleSearch,
+                        children: "Tìm kiếm"
+                    }, void 0, false, {
+                        fileName: "[project]/src/app/(admin)/products/page.tsx",
+                        lineNumber: 125,
+                        columnNumber: 9
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/src/app/(admin)/products/page.tsx",
+                lineNumber: 101,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "table-wrapper",
+                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("table", {
+                    className: "products-table",
+                    children: [
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("thead", {
+                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("tr", {
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
+                                        children: "Ảnh"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                        lineNumber: 135,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
+                                        children: "Sản phẩm"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                        lineNumber: 136,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
+                                        children: "Giá"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                        lineNumber: 137,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
+                                        children: "Tồn kho"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                        lineNumber: 138,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
+                                        children: "Danh mục"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                        lineNumber: 139,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
+                                        style: {
+                                            textAlign: "center"
+                                        },
+                                        children: "Thao tác"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                        lineNumber: 140,
+                                        columnNumber: 15
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                lineNumber: 134,
+                                columnNumber: 13
+                            }, this)
+                        }, void 0, false, {
+                            fileName: "[project]/src/app/(admin)/products/page.tsx",
+                            lineNumber: 133,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("tbody", {
+                            children: paginatedProducts.map((product)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("tr", {
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
+                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                                                src: product.image || "/no-image.png",
+                                                className: "product-image",
+                                                alt: product.name
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                                lineNumber: 147,
+                                                columnNumber: 19
+                                            }, this)
+                                        }, void 0, false, {
+                                            fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                            lineNumber: 146,
+                                            columnNumber: 17
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
+                                            className: "product-name",
+                                            children: product.name
+                                        }, void 0, false, {
+                                            fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                            lineNumber: 153,
+                                            columnNumber: 17
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
+                                            className: "product-price",
+                                            children: [
+                                                product.price.toLocaleString(),
+                                                "đ"
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                            lineNumber: 154,
+                                            columnNumber: 17
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
+                                            className: "product-stock",
+                                            children: product.stock
+                                        }, void 0, false, {
+                                            fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                            lineNumber: 155,
+                                            columnNumber: 17
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
+                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                className: "product-category",
+                                                children: product.category || "Chưa phân loại"
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                                lineNumber: 157,
+                                                columnNumber: 19
+                                            }, this)
+                                        }, void 0, false, {
+                                            fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                            lineNumber: 156,
+                                            columnNumber: 17
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
+                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                className: "action-buttons",
+                                                children: [
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                                        className: "edit-btn",
+                                                        onClick: ()=>handleEditProduct(product),
+                                                        children: "Sửa"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                                        lineNumber: 163,
+                                                        columnNumber: 21
+                                                    }, this),
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                                        className: "delete-btn",
+                                                        onClick: ()=>handleDelete(product.id),
+                                                        children: "Xóa"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                                        lineNumber: 164,
+                                                        columnNumber: 21
+                                                    }, this)
+                                                ]
+                                            }, void 0, true, {
+                                                fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                                lineNumber: 162,
+                                                columnNumber: 19
+                                            }, this)
+                                        }, void 0, false, {
+                                            fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                            lineNumber: 161,
+                                            columnNumber: 17
+                                        }, this)
+                                    ]
+                                }, product.id, true, {
+                                    fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                    lineNumber: 145,
+                                    columnNumber: 15
+                                }, this))
+                        }, void 0, false, {
+                            fileName: "[project]/src/app/(admin)/products/page.tsx",
+                            lineNumber: 143,
+                            columnNumber: 11
+                        }, this)
+                    ]
+                }, void 0, true, {
+                    fileName: "[project]/src/app/(admin)/products/page.tsx",
+                    lineNumber: 132,
+                    columnNumber: 9
+                }, this)
+            }, void 0, false, {
+                fileName: "[project]/src/app/(admin)/products/page.tsx",
+                lineNumber: 131,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "pagination",
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: "pagination-info",
+                        children: [
+                            "Trang ",
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
+                                children: currentPage
+                            }, void 0, false, {
+                                fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                lineNumber: 176,
+                                columnNumber: 17
+                            }, this),
+                            " / ",
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
+                                children: totalPages
+                            }, void 0, false, {
+                                fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                lineNumber: 176,
+                                columnNumber: 50
+                            }, this),
+                            " ·  Tổng ",
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
+                                children: filteredProducts.length
+                            }, void 0, false, {
+                                fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                lineNumber: 177,
+                                columnNumber: 30
+                            }, this),
+                            " sản phẩm"
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/src/app/(admin)/products/page.tsx",
+                        lineNumber: 175,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: "pagination-controls",
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                onClick: ()=>setCurrentPage(1),
+                                disabled: currentPage === 1,
+                                children: "««"
+                            }, void 0, false, {
+                                fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                lineNumber: 181,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                onClick: ()=>setCurrentPage((p)=>p - 1),
+                                disabled: currentPage === 1,
+                                children: "‹"
+                            }, void 0, false, {
+                                fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                lineNumber: 182,
+                                columnNumber: 11
+                            }, this),
+                            Array.from({
+                                length: totalPages
+                            }, (_, i)=>i + 1).map((page)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                    onClick: ()=>setCurrentPage(page),
+                                    className: currentPage === page ? 'active' : '',
+                                    children: page
+                                }, page, false, {
+                                    fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                    lineNumber: 185,
+                                    columnNumber: 13
+                                }, this)),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                onClick: ()=>setCurrentPage((p)=>p + 1),
+                                disabled: currentPage === totalPages,
+                                children: "›"
+                            }, void 0, false, {
+                                fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                lineNumber: 194,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                onClick: ()=>setCurrentPage(totalPages),
+                                disabled: currentPage === totalPages,
+                                children: "»»"
+                            }, void 0, false, {
+                                fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                lineNumber: 195,
+                                columnNumber: 11
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/src/app/(admin)/products/page.tsx",
+                        lineNumber: 180,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: "pagination-size",
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                                children: "Bản ghi/trang:"
+                            }, void 0, false, {
+                                fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                lineNumber: 199,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("select", {
+                                value: pageSize,
+                                onChange: handlePageSizeChange,
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                                        value: 10,
+                                        children: "10"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                        lineNumber: 201,
+                                        columnNumber: 13
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                                        value: 20,
+                                        children: "20"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                        lineNumber: 202,
+                                        columnNumber: 13
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                                        value: 30,
+                                        children: "30"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                        lineNumber: 203,
+                                        columnNumber: 13
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                                        value: 40,
+                                        children: "40"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                        lineNumber: 204,
+                                        columnNumber: 13
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                                        value: 50,
+                                        children: "50"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                        lineNumber: 205,
+                                        columnNumber: 13
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/src/app/(admin)/products/page.tsx",
+                                lineNumber: 200,
+                                columnNumber: 11
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/src/app/(admin)/products/page.tsx",
+                        lineNumber: 198,
+                        columnNumber: 9
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/src/app/(admin)/products/page.tsx",
+                lineNumber: 174,
+                columnNumber: 7
+            }, this),
+            showForm && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "modal-overlay",
+                onClick: ()=>setShowForm(false),
+                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                    className: "modal-content",
+                    onClick: (e)=>e.stopPropagation(),
+                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$admin$2f$ProductForm$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                        product: editingProduct,
+                        onClose: ()=>setShowForm(false),
+                        onSave: handleSaveProduct
+                    }, void 0, false, {
+                        fileName: "[project]/src/app/(admin)/products/page.tsx",
+                        lineNumber: 214,
+                        columnNumber: 13
+                    }, this)
+                }, void 0, false, {
+                    fileName: "[project]/src/app/(admin)/products/page.tsx",
+                    lineNumber: 213,
+                    columnNumber: 11
+                }, this)
+            }, void 0, false, {
+                fileName: "[project]/src/app/(admin)/products/page.tsx",
+                lineNumber: 212,
+                columnNumber: 9
+            }, this)
+        ]
+    }, void 0, true, {
+        fileName: "[project]/src/app/(admin)/products/page.tsx",
+        lineNumber: 91,
+        columnNumber: 5
+    }, this);
+}
+_s(ProductsPage, "e2jODd24cv6zPFU6qn3zorVLRUA=");
+_c = ProductsPage;
+var _c;
+__turbopack_context__.k.register(_c, "ProductsPage");
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+]);
+
+//# sourceMappingURL=src_a8cdc635._.js.map

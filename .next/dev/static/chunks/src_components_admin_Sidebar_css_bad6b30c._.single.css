@@ -1,0 +1,50 @@
+/* [project]/src/components/admin/Sidebar.css [app-client] (css) */
+.sidebar {
+  color: #fff;
+  z-index: 1000;
+  background: #111827;
+  flex-direction: column;
+  width: 250px;
+  height: 100vh;
+  display: flex;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+.sidebar-logo {
+  color: #3b82f6;
+  border-bottom: 1px solid #1f2937;
+  padding: 24px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.sidebar-menu {
+  flex: 1;
+  padding: 15px;
+}
+
+.sidebar-item {
+  color: #d1d5db;
+  border-radius: 10px;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+  padding: 12px;
+  text-decoration: none;
+  transition: all .2s;
+  display: flex;
+}
+
+.sidebar-item:hover {
+  color: #fff;
+  background: #1f2937;
+}
+
+.sidebar-item.active {
+  color: #fff;
+  background: #2563eb;
+}
+
+/*# sourceMappingURL=src_components_admin_Sidebar_css_bad6b30c._.single.css.map*/
